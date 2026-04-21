@@ -1,5 +1,3 @@
-# Challenges & Limitations
-
 ## 🧱 Problems Faced During Development
 
 ---
