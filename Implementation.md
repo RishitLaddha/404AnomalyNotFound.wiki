@@ -89,7 +89,7 @@ Visit [https://404-anomaly-not-found.vercel.app/](https://404-anomaly-not-found.
     └── package.json
 ```
 
-> Add screenshot of folder structure here.
+> <img width="1312" height="912" alt="Screenshot 2026-04-22 at 03 38 38" src="https://github.com/user-attachments/assets/07f3010a-1316-4f36-a931-8253cd2e9767" />
 
 ---
 
@@ -155,7 +155,7 @@ def mitre_tag(score, raw_request):
     return "T1190 - Unknown Anomaly"
 ```
 
-> Add screenshot of WAF proxy terminal output here.
+> <img width="1215" height="717" alt="Screenshot 2026-04-21 at 12 31 44" src="https://github.com/user-attachments/assets/a067805e-ee0b-4da2-a845-10257ab7551e" />
 
 ---
 
