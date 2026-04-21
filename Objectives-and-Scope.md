@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Objectives &amp; Scope</h1>
 <h2>🎯 Project Objectives</h2>
 <ul>
 <li><strong>Design an unsupervised Transformer autoencoder</strong> trained exclusively on benign HTTP traffic, eliminating any dependency on labeled attack datasets.</li>
