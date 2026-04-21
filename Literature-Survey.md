@@ -1,6 +1,5 @@
-<html><head></head><body><h1>Literature Survey / Related Work</h1>
+
 <h2>📖 Research Papers &amp; Articles</h2>
-<hr>
 <h3>1. Vaswani et al. — "Attention Is All You Need" (2017)</h3>
 <p><strong>Source:</strong> NeurIPS 2017 | <a href="https://arxiv.org/abs/1706.03762">arxiv.org/abs/1706.03762</a></p>
 <p>The foundational paper introducing the Transformer architecture. The self-attention mechanism enables the model to capture long-range dependencies in sequential data — critical for understanding the structural relationships between tokens in an HTTP request (e.g., how a parameter value relates to the endpoint path). This architecture forms the core of our autoencoder's encoder and decoder stacks.</p>
