@@ -89,7 +89,9 @@ Visit [https://404-anomaly-not-found.vercel.app/](https://404-anomaly-not-found.
     └── package.json
 ```
 
-> <img width="1312" height="912" alt="Screenshot 2026-04-22 at 03 38 38" src="https://github.com/user-attachments/assets/07f3010a-1316-4f36-a931-8253cd2e9767" />
+> 
+<img width="315" height="644" alt="Screenshot 2026-04-22 at 03 39 54" src="https://github.com/user-attachments/assets/3c928a6f-c553-4f47-9ed1-e03f9d4b92af" />
+
 
 ---
 
