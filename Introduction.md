@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Introduction</h1>
 <h2>📚 Background</h2>
 <p>Web Application Firewalls (WAFs) are the first line of defence for modern web applications. They inspect incoming HTTP/HTTPS traffic and block malicious requests before they reach the application layer. As web attacks have grown in volume and sophistication — from simple SQL injections to advanced zero-day exploits — conventional WAFs have struggled to keep pace.</p>
 <p>Rule-based WAFs like ModSecurity operate on hand-crafted signatures and regular expressions. While they are interpretable and fast, they require continuous, manual rule updates and are routinely bypassed by minor obfuscations (e.g., <code>SeLeCt</code> instead of <code>SELECT</code>). The cybersecurity community has increasingly turned to machine learning, but most ML-based WAFs still rely on supervised learning, requiring expensive, curated datasets of labeled attacks.</p>
