@@ -1,4 +1,4 @@
-# 📁 Wiki Pages
+# 📁 404AnomalyNotFound
 
 - **[Page 1 — Home](Home)**
 - **[Page 2 — Introduction](Introduction)**
