@@ -1,6 +1,5 @@
-# Future Scope
 
-## 🔭 Possible Improvements
+# 🔭 Possible Improvements
 
 ---
 
