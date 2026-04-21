@@ -1,14 +1,3 @@
-<html><head></head><body><h1>Technologies Used</h1>
-<h2>Programming Languages</h2>
-
-Language | Version | Role
--- | -- | --
-Python | 3.10+ | WAF proxy, model training, tokenizer, backend
-JavaScript (ES2022) | — | React dashboard frontend
-Bash | — | Docker setup, terminal commands, attack scripts
-
-</body></html># Technologies Used
-
 ## Programming Languages
 
 | Language | Version | Role |
